@@ -1,9 +1,9 @@
 /* --- ESTILOS GERAIS (ESTILO MAKESHIP) --- */
 :root {
-    --bg-site: #530ba590;
+    --bg-site: #530ba5c0;
     --bg-card: #58545433;
-    --text-main: #111827;
-    --text-muted: #0d0d0e;
+    --text-main: #ffffff;
+    --text-muted: #f3f4f6;
     --accent-blue: #7210b8a6;
     --accent-success: #10b981;
     --radius-large: 20px;
@@ -371,7 +371,7 @@ body {
 .product-image-main {
     flex: 1;
     min-width: 320px;
-    background: #e5e7eb !important;
+    background: #6b7280 !important;
     border-radius: 20px;
     padding: 20px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
@@ -382,7 +382,7 @@ body {
     margin-bottom: 20px;
     border-radius: 15px;
     overflow: hidden;
-    background: #e5e7eb !important;
+    background: #6b7280 !important;
     height: 450px;                    /* Altura fixa da imagem principal */
     display: flex;
     align-items: center;
@@ -459,8 +459,7 @@ a {
 }
 
 
-/* Mescla o fundo branco das fotos com o cinza claro da galeria */
-#mainProductImage,
-.thumb {
-    mix-blend-mode: multiply;
-}
+/* Textos e links claros sobre o roxo escuro */
+.logo span { color: #e9d5ff; }
+a.cart-btn, .cart-btn, .brand-item, .brand-item a, .filter-group a { color: #ffffff; }
+select option { color: #111827; }
