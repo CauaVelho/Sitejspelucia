@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      # Senha apenas para uso local, no seu computador
+      POSTGRES_USER: beamdeep
+      POSTGRES_PASSWORD: beamdeep
+      POSTGRES_DB: beamdeep
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - dados:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U beamdeep"]
+      interval: 3s
+      retries: 20
+
+  site:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://beamdeep:beamdeep@db:5432/beamdeep
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  dados:

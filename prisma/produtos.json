@@ -1,0 +1,209 @@
+{
+  "marcas": [
+    {
+      "slug": "csm",
+      "nome": "Chainsaw Man"
+    },
+    {
+      "slug": "fateSG",
+      "nome": "Fate SAGA"
+    },
+    {
+      "slug": "jjk",
+      "nome": "Jujutsu Kaisen"
+    },
+    {
+      "slug": "deltarune",
+      "nome": "Deltarune"
+    }
+  ],
+  "produtos": [
+    {
+      "slug": "pochita",
+      "nome": "Pelúcia Pochita",
+      "preco": "89.99",
+      "marca": "csm",
+      "imagem": "/png/pochita.png",
+      "fotos": [
+        "/png/pochita.png",
+        "/png/pochita1.jpeg"
+      ],
+      "resumo": "Pochita o ser mais fofo de Chainsaw Man pode ser seu! Como uma pelúcia decorativa. Edição estritamente limitada.",
+      "descricao": "Pochita é um dos personagens mais importantes de Chainsaw Man. Inicialmente, ele aparece como um pequeno demônio com aparência de motosserra, tornando-se o melhor amigo e companheiro de Denji durante os anos em que ambos sobrevivem caçando demônios. Leal e silencioso, Pochita divide com Denji não apenas as dificuldades da vida, mas também o sonho simples de um futuro melhor.",
+      "vendidos": 170,
+      "progresso": 85,
+      "destaque": true,
+      "destaqueVendidos": 170,
+      "destaqueProgresso": 85
+    },
+    {
+      "slug": "denji",
+      "nome": "Pelúcia Denji",
+      "preco": "99.99",
+      "marca": "csm",
+      "imagem": "/png/denji.jpg",
+      "fotos": [
+        "/png/denji.jpg",
+        "/png/denji1.jpg"
+      ],
+      "resumo": "Adquira agora essa pelúcia exclusiva de Chainsaw Man...",
+      "descricao": "Denji é o protagonista de Chainsaw Man. Após herdar as dívidas de seu pai, ele vive na extrema pobreza, trabalhando como caçador de demônios ao lado de seu fiel companheiro, Pochita. Depois de ser traído e morto, Pochita sacrifica a própria vida para salvá-lo, tornando-se seu coração e transformando Denji no lendário Chainsaw Man, um híbrido entre humano e demônio.",
+      "vendidos": 73,
+      "progresso": 50,
+      "destaque": false,
+      "destaqueVendidos": null,
+      "destaqueProgresso": null
+    },
+    {
+      "slug": "reze",
+      "nome": "Pelúcia Reze",
+      "preco": "109.99",
+      "marca": "csm",
+      "imagem": "/png/reze.jpg",
+      "fotos": [
+        "/png/reze.jpg",
+        "/png/reze1.png",
+        "/png/reze2.webp"
+      ],
+      "resumo": "Reze, a mais amada e popular entre os fãs...",
+      "descricao": "Reze é uma das personagens mais memoráveis de Chainsaw Man. Ela surge como uma jovem simpática, divertida e aparentemente comum, conquistando rapidamente a confiança e o coração de Denji. No entanto, por trás de sua personalidade gentil, esconde-se uma guerreira altamente treinada e uma híbrida do Demônio da Bomba, enviada em uma missão para capturar o coração de Denji.",
+      "vendidos": 80,
+      "progresso": 85,
+      "destaque": false,
+      "destaqueVendidos": null,
+      "destaqueProgresso": null
+    },
+    {
+      "slug": "gilgamesh",
+      "nome": "Pelúcia Gilgamesh",
+      "preco": "100.99",
+      "marca": "fateSG",
+      "imagem": "/png/gilgamesh.png",
+      "fotos": [
+        "/png/gilgamesh1.webp",
+        "/png/gilgamesh2.webp"
+      ],
+      "resumo": "O maior rei de toda Babilônia, agora disponivel como uma pelúcia adorável para sua estante. Garanta o seu agora.",
+      "descricao": "Gilgamesh é um dos Servos mais poderosos e icônicos da franquia Fate. Baseado no lendário Rei dos Heróis da antiga Mesopotâmia, ele pertence à classe Archer e é conhecido por seu orgulho inabalável, sua confiança absoluta e sua visão de que poucos são dignos de estar ao seu lado. Considerando-se o verdadeiro rei da humanidade, Gilgamesh demonstra um enorme desprezo por aqueles que julga inferiores.",
+      "vendidos": 170,
+      "progresso": 85,
+      "destaque": true,
+      "destaqueVendidos": 342,
+      "destaqueProgresso": 100
+    },
+    {
+      "slug": "oberon",
+      "nome": "Pelúcia Oberon",
+      "preco": "90.99",
+      "marca": "fateSG",
+      "imagem": "/png/oberon.jpg",
+      "fotos": [
+        "/png/oberon1.jpg",
+        "/png/oberon2.jpg"
+      ],
+      "resumo": "Adquira agora o grande Rei das Fadas,Oberon...",
+      "descricao": "Oberon é um dos personagens mais complexos e enigmáticos da franquia Fate/Grand Order. Inspirado no lendário rei das fadas do folclore europeu, ele se apresenta como um Servo da classe Pretender, exibindo uma personalidade carismática, inteligente e bem-humorada. Sempre envolto em mistérios, Oberon demonstra grande habilidade para manipular situações e esconder suas verdadeiras intenções por trás de um comportamento amigável.",
+      "vendidos": 73,
+      "progresso": 50,
+      "destaque": false,
+      "destaqueVendidos": null,
+      "destaqueProgresso": null
+    },
+    {
+      "slug": "gojo",
+      "nome": "Pelúcia Satoru Gojo",
+      "preco": "120.00",
+      "marca": "jjk",
+      "imagem": "/png/gojo.png",
+      "fotos": [
+        "/png/gojo.png",
+        "/png/gojo1.jpg",
+        "/png/gojo2.jpg"
+      ],
+      "resumo": "Entre o ceús e a terra, ele pode ser seu! Adquira essa pelúcia exclusiva do Satoru Gojo.",
+      "descricao": "Satoru Gojo é um dos personagens mais poderosos e carismáticos de Jujutsu Kaisen. Reconhecido como o feiticeiro mais forte de sua geração, Gojo combina um talento incomparável com uma personalidade confiante, descontraída e provocadora. Apesar de seu jeito irreverente, ele carrega a responsabilidade de proteger o mundo das maldições e acredita que a melhor forma de transformar a sociedade jujutsu é formando uma nova geração de feiticeiros capazes de superar as antigas tradições.",
+      "vendidos": 170,
+      "progresso": 85,
+      "destaque": true,
+      "destaqueVendidos": 240,
+      "destaqueProgresso": 85
+    },
+    {
+      "slug": "nanami",
+      "nome": "Pelúcia Nanami Kento",
+      "preco": "108.99",
+      "marca": "jjk",
+      "imagem": "/png/nanami.webp",
+      "fotos": [
+        "/png/nanami.webp",
+        "/png/nanami1.webp",
+        "/png/nanami2.webp",
+        "/png/nanami3.webp"
+      ],
+      "resumo": "Adquira agora essa pelúcia exclusiva do Nanami ...",
+      "descricao": "Kento Nanami é um dos feiticeiros mais respeitados de Jujutsu Kaisen. Ex-funcionário do mercado financeiro, ele abandonou a vida corporativa para retornar ao mundo do Jujutsu, acreditando que, apesar dos perigos, seu trabalho como feiticeiro poderia realmente proteger vidas. Conhecido por sua personalidade séria, disciplinada e extremamente racional, Nanami enfrenta cada missão com profissionalismo, sempre colocando o dever acima dos próprios interesses.",
+      "vendidos": 73,
+      "progresso": 50,
+      "destaque": false,
+      "destaqueVendidos": null,
+      "destaqueProgresso": null
+    },
+    {
+      "slug": "itadori",
+      "nome": "Pelúcia Yuji Itadori",
+      "preco": "110.00",
+      "marca": "jjk",
+      "imagem": "/png/itadori.webp",
+      "fotos": [
+        "/png/itadori.webp",
+        "/png/itadori2.jpg",
+        "/png/itadori3.jpg"
+      ],
+      "resumo": "Itadori Yuji um dos protagonista mais famoso da atualidade...",
+      "descricao": "Yuji Itadori é o protagonista principal da obra Jujutsu Kaisen, criada por Gege Akutami. Um estudante comum com força física sobre-humana, ele tem sua vida virada de cabeça para baixo ao ingerir um dos dedos de Ryomen Sukuna para salvar seus amigos, tornando-se um feiticeiro jujutsu e mergulhando em um mundo de maldições e tragédias.",
+      "vendidos": 80,
+      "progresso": 85,
+      "destaque": false,
+      "destaqueVendidos": null,
+      "destaqueProgresso": null
+    },
+    {
+      "slug": "kris",
+      "nome": "Pelúcia Kris",
+      "preco": "100.00",
+      "marca": "deltarune",
+      "imagem": "/png/kris.jpg",
+      "fotos": [
+        "/png/kris.jpg",
+        "/png/kris1.webp",
+        "/png/kris2.webp"
+      ],
+      "resumo": "Kris,o protagonista do jogo Deltarune...",
+      "descricao": "Kris é o protagonista de Deltarune. Um humano de personalidade reservada e poucas palavras, Kris vive uma rotina aparentemente comum até ser levado ao misterioso Mundo das Trevas, onde descobre que faz parte de uma antiga profecia destinada a restaurar o equilíbrio entre a Luz e a Escuridão. Ao lado de seus companheiros, enfrenta desafios, faz alianças e toma decisões que influenciam diretamente o destino desse universo.",
+      "vendidos": 170,
+      "progresso": 85,
+      "destaque": false,
+      "destaqueVendidos": null,
+      "destaqueProgresso": null
+    },
+    {
+      "slug": "ralsei",
+      "nome": "Pelúcia Ralsei",
+      "preco": "130.00",
+      "marca": "deltarune",
+      "imagem": "/png/ralsei.png",
+      "fotos": [
+        "/png/ralsei.png",
+        "/png/ralsei1.png",
+        "/png/ralsei2.jpg"
+      ],
+      "resumo": "Adquira agora essa pelúcia do Ralsei, um dos personagens...",
+      "descricao": "Ralsei é um dos protagonistas de Deltarune. Conhecido como o Príncipe das Trevas, Ralsei é um jovem gentil, educado e extremamente otimista, que guia os heróis em sua missão para restaurar o equilíbrio entre a Luz e a Escuridão Sempre disposto a ajudar, ele acredita que a compreensão, a amizade e a compaixão são mais poderosas do que a violência, buscando resolver conflitos sem recorrer à força sempre que possível.",
+      "vendidos": 73,
+      "progresso": 50,
+      "destaque": false,
+      "destaqueVendidos": null,
+      "destaqueProgresso": null
+    }
+  ]
+}
