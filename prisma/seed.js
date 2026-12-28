@@ -14,11 +14,20 @@ for (const [ordem, { slug, nome }] of dados.marcas.entries()) {
 
 for (const [ordem, { marca, vendidos, ...produto }] of dados.produtos.entries()) {
   const campos = { ...produto, ordem, marcaSlug: marca };
-  // "vendidos" só é definido na criação, para não apagar as vendas já feitas
-  await prisma.produto.upsert({
+  const salvo = await prisma.produto.upsert({
     where: { slug: produto.slug },
     update: campos,
-    create: { ...campos, vendidos },
+    create: campos,
+  });
+
+  // Total vendido = número inicial (produtos.json) + unidades dos pedidos gravados
+  const pedidos = await prisma.itemPedido.aggregate({
+    where: { produtoId: salvo.id },
+    _sum: { quantidade: true },
+  });
+  await prisma.produto.update({
+    where: { id: salvo.id },
+    data: { vendidos: vendidos + (pedidos._sum.quantidade ?? 0) },
   });
 }
 

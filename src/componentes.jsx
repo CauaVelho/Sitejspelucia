@@ -26,8 +26,11 @@ export function Voltar({ para = '/', children = 'Voltar à Loja' }) {
   );
 }
 
+// Quantidade de vendas que enche a barra por completo
+const META_DE_VENDAS = 400;
+
 // Grade de cards com a janela flutuante de detalhes
-export function Cards({ produtos, destaque = false }) {
+export function Cards({ produtos }) {
   const [aberto, setAberto] = useState(null);
   const navegar = useNavigate();
 
@@ -35,8 +38,7 @@ export function Cards({ produtos, destaque = false }) {
     <>
       <div className="products-grid">
         {produtos.map((p) => {
-          const vendidos = destaque ? p.destaqueVendidos : p.vendidos;
-          const progresso = destaque ? p.destaqueProgresso : p.progresso;
+          const progresso = Math.min(100, (p.vendidos / META_DE_VENDAS) * 100);
           return (
             <div className="product-card" key={p.id} onClick={() => setAberto(p)}>
               <div className="img-container">
@@ -49,7 +51,7 @@ export function Cards({ produtos, destaque = false }) {
                   <div className={`progress-bar ${progresso === 100 ? 'funded' : ''}`} style={{ width: `${progresso}%` }} />
                 </div>
                 <div className="progress-text">
-                  <span><strong>{vendidos}</strong> vendidos</span>
+                  <span><strong>{p.vendidos}</strong> vendidos</span>
                 </div>
               </div>
             </div>

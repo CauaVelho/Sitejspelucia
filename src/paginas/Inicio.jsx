@@ -38,7 +38,7 @@ export default function Inicio() {
       </section>
 
       <main>
-        <Cards produtos={destaques} destaque />
+        <Cards produtos={destaques} />
       </main>
     </div>
   );

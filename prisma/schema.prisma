@@ -23,10 +23,7 @@ model Produto {
   resumo            String
   descricao         String
   vendidos          Int          @default(0)
-  progresso         Int          @default(0)
   destaque          Boolean      @default(false)
-  destaqueVendidos  Int?
-  destaqueProgresso Int?
   ordem             Int
   marcaSlug         String
   marca             Marca        @relation(fields: [marcaSlug], references: [slug])
