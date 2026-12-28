@@ -463,3 +463,30 @@ a {
 .logo span { color: #e9d5ff; }
 a.cart-btn, .cart-btn, .brand-item, .brand-item a, .filter-group a { color: #ffffff; }
 select option { color: #111827; }
+
+/* Aviso de produto adicionado ao carrinho */
+.aviso-carrinho {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 300;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: max-content;
+    max-width: 90vw;
+    padding: 10px 20px 10px 10px;
+    background: #ffffff;
+    color: #111827;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    font-weight: 600;
+    pointer-events: none;
+}
+.aviso-carrinho img {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 10px;
+}

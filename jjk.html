@@ -95,10 +95,10 @@
                 <h3>Filtros</h3>
                 <div class="filter-group">
                     <strong>Product Type</strong><br><br>
-                   <label><input type="checkbox" checked><a href="csm.html">Chainsaw Man </a></label>
-                    <label><input type="checkbox"> <a href="fateSG.html">Fate SAGA </a></label>
-                    <label><input type="checkbox"> <a href="jjk.html"> Jujutsu Kaisen</a> </label>
-                     <label><input type="checkbox"> <a href="deltarune.html"> Deltarune </a></label>
+                    <label><input type="checkbox" class="filtro-marca" value="csm"> Chainsaw Man</label>
+                    <label><input type="checkbox" class="filtro-marca" value="fateSG"> Fate SAGA</label>
+                    <label><input type="checkbox" class="filtro-marca" value="jjk" checked> Jujutsu Kaisen</label>
+                    <label><input type="checkbox" class="filtro-marca" value="deltarune"> Deltarune</label>
                 </div>
             </aside>
 
@@ -106,62 +106,7 @@
             <section class="products-area">
                 <h1>Jujutsu Kaisen Collection</h1>
                 
-                <div class="products-grid">
-                    
-                    <div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Satoru Gojo', 'R$ 120,00', 'png/gojo.png', 'Entre o ceús e a terra, ele pode ser seu! ...','gojo.html')">
-                        <div class="img-container">
-                            <img src="png/gojo.png" alt="Satoru Gojo">
-                        </div>
-                        <div class="card-info">
-                            <h3 class="product-title">Pelúcia Satoru Gojo</h3>
-                            <p class="product-price">R$ 120,00</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>170</strong> vendidos</span>
-                            </div>
-                        </div>
-                    </div>
-
-                     <div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Nanami Kento', 'R$108,99', 'png/nanami.webp', 'Adquira agora essa pelúcia exclusiva do Nanami ...','nanami.html')"> 
-
-                        <div class="img-container">
-                            <img src="png/nanami.webp" alt="Nanami Kento">
-                         </div>
-                         <div class="card-info">
-                            <h3 class="product-title">Pelúcia Nanami Kento</h3>
-                            <p class="product-price">R$108,99</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 50%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>73</strong> vendidos</span>
-                            </div>
-                         </div>
-                    </div> 
-                   
-                
-
-                <div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Yuji Itadori', 'R$ 110,00', 'png/itadori.webp', 'Itadori Yuji um dos protagonista mais famoso da atualidade...','itadori.html')">
-                        <div class="img-container">
-                            <img src="png/itadori.webp" alt="Yuji Itadori">
-                        </div>
-                        <div class="card-info">
-                            <h3 class="product-title">Pelúcia Yuji Itadori</h3>
-                            <p class="product-price">R$ 110,00</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>80</strong> vendidos</span>
-                            </div> 
-                        </div>
-                    </div>
-                    <!-- Adicione mais cards aqui conforme necessário -->
-                    
-                </div>
-            </div>
+                <div class="products-grid" id="catalogo" data-marca="jjk"></div>
             </section>
         </div>
     </div>

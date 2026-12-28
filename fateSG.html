@@ -95,10 +95,10 @@
                 <h3>Filtros</h3>
                 <div class="filter-group">
                     <strong>Product Type</strong><br><br>
-                    <label><input type="checkbox" checked><a href="csm.html">Chainsaw Man </a></label>
-                    <label><input type="checkbox"> <a href="fateSG.html">Fate SAGA </a></label>
-                    <label><input type="checkbox"> <a href="jjk.html"> Jujutsu Kaisen</a> </label>
-                     <label><input type="checkbox"> <a href="deltarune.html"> Deltarune </a></label>
+                    <label><input type="checkbox" class="filtro-marca" value="csm"> Chainsaw Man</label>
+                    <label><input type="checkbox" class="filtro-marca" value="fateSG" checked> Fate SAGA</label>
+                    <label><input type="checkbox" class="filtro-marca" value="jjk"> Jujutsu Kaisen</label>
+                    <label><input type="checkbox" class="filtro-marca" value="deltarune"> Deltarune</label>
                 </div>
             </aside>
 
@@ -106,62 +106,7 @@
             <section class="products-area">
                 <h1>Fate SAGA Collection</h1>
                 
-                <div class="products-grid">
-                    
-                    <div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Gilgamesh', 'R$ 100,99', 'png/gilgamesh.png', 'O maior rei de toda Babilônia, agora disponivel ...','gilgamesh.html')">
-                        <div class="img-container">
-                            <img src="png/gilgamesh.png" alt="Gilgamesh">
-                        </div>
-                        <div class="card-info">
-                            <h3 class="product-title">Pelúcia Gilgamesh</h3>
-                            <p class="product-price">R$ 100,99</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>170</strong> vendidos</span>
-                            </div>
-                        </div>
-                    </div>
-
-                     <div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Oberon', 'R$90,99', 'png/oberon.jpg', 'Adquira agora o grande Rei das Fadas,Oberon...','oberon.html')"> 
-
-                        <div class="img-container">
-                            <img src="png/oberon.jpg" alt="Oberon">
-                         </div>
-                         <div class="card-info">
-                            <h3 class="product-title">Pelúcia Oberon</h3>
-                            <p class="product-price">R$90,99</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 50%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>73</strong> vendidos</span>
-                            </div>
-                         </div>
-                    </div> 
-                   
-                
-
-                <!--<div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Reze', 'R$ 109,99', 'png/reze.jpg', 'Reze, a mais amada e popular entre os fãs...','reze.html')">
-                        <div class="img-container">
-                            <img src="png/reze.jpg" alt="Reze">
-                        </div>
-                        <div class="card-info">
-                            <h3 class="product-title">Pelúcia Reze</h3>
-                            <p class="product-price">R$ 109,99</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>80</strong> vendidos</span>
-                            </div> -->
-                        </div>
-                    </div>
-                    <!-- Adicione mais cards aqui conforme necessário -->
-                    
-                </div>
-            </div>
+                <div class="products-grid" id="catalogo" data-marca="fateSG"></div>
             </section>
         </div>
     </div>

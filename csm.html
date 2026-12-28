@@ -94,10 +94,10 @@
                 <h3>Filtros</h3>
                 <div class="filter-group">
                     <strong>Product Type</strong><br><br>
-                    <label><input type="checkbox" checked><a href="csm.html">Chainsaw Man </a></label>
-                    <label><input type="checkbox"> <a href="fateSG.html">Fate SAGA </a></label>
-                    <label><input type="checkbox"> <a href="jjk.html"> Jujutsu Kaisen</a> </label>
-                     <label><input type="checkbox"> <a href="deltarune.html"> Deltarune </a></label>
+                    <label><input type="checkbox" class="filtro-marca" value="csm" checked> Chainsaw Man</label>
+                    <label><input type="checkbox" class="filtro-marca" value="fateSG"> Fate SAGA</label>
+                    <label><input type="checkbox" class="filtro-marca" value="jjk"> Jujutsu Kaisen</label>
+                    <label><input type="checkbox" class="filtro-marca" value="deltarune"> Deltarune</label>
                 </div>
             </aside>
 
@@ -105,60 +105,7 @@
             <section class="products-area">
                 <h1>Chainsaw Man Collection</h1>
                 
-                <div class="products-grid">
-                    
-                    <div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Pochita', 'R$ 89,99', 'png/pochita.png', 'Pochita o ser mais fofo de Chainsaw Man...','pochita.html')">
-                        <div class="img-container">
-                            <img src="png/pochita.png" alt="Pochita">
-                        </div>
-                        <div class="card-info">
-                            <h3 class="product-title">Pelúcia Pochita</h3>
-                            <p class="product-price">R$ 89,99</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>170</strong> vendidos</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Denji', 'R$99,99', 'png/denji.jpg', 'Adquira agora essa pelúcia exclusiva de Chainsaw Man...','denji.html')">
-                        <div class="img-container">
-                            <img src="png/denji.jpg" alt="Denji">
-                         </div>
-                         <div class="card-info">
-                            <h3 class="product-title">Pelúcia Denji</h3>
-                            <p class="product-price">R$99,99</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 50%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>73</strong> vendidos</span>
-                            </div>
-                         </div>
-                    </div>
-                
-
-                <div class="product-card" onclick="abrirJanelaFlutuante('Pelúcia Reze', 'R$ 109,99', 'png/reze.jpg', 'Reze, a mais amada e popular entre os fãs...','reze.html')">
-                        <div class="img-container">
-                            <img src="png/reze.jpg" alt="Reze">
-                        </div>
-                        <div class="card-info">
-                            <h3 class="product-title">Pelúcia Reze</h3>
-                            <p class="product-price">R$ 109,99</p>
-                            <div class="progress-box">
-                                <div class="progress-bar" style="width: 85%;"></div>
-                            </div>
-                            <div class="progress-text">
-                                <span><strong>80</strong> vendidos</span>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Adicione mais cards aqui conforme necessário -->
-                    
-                </div>
-            </div>
+                <div class="products-grid" id="catalogo" data-marca="csm"></div>
             </section>
         </div>
     </div>
